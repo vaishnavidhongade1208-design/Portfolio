@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           portfolio
+        </title>
+        <style>
+            /* ================================
+Global Styles
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: Arial, Helvetica, sans-serif;
+line-height: 1.6;
+color: #222;
+background: #f8fafc;
+}
+
+/* ================================
+Navigation
+================================ */
+
+header {
+background: #0f172a;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+.navbar {
+max-width: 1200px;
+margin: auto;
+padding: 18px 30px;
+
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+
+.logo {
+color: white;
+font-size: 25px;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 25px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-size: 15px;
+transition: 0.3s;
+}
+
+.nav-links a:hover {
+color: #38bdf8;
+}
+
+/* ================================
+Hero Section
+================================ */
+
+.hero {
+min-height: 90vh;
+max-width: 1200px;
+margin: auto;
+padding: 80px 30px;
+
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+
+}
+
+.hero-content {
+max-width: 650px;
+}
+
+.welcome {
+color: #0284c7;
+font-weight: bold;
+letter-spacing: 2px;
+margin-bottom: 10px;
+}
+
+.hero h1 {
+font-size: 55px;
+margin-bottom: 15px;
+color: #0f172a;
+}
+
+.hero h1 span {
+color: #0284c7;
+}
+
+.hero h2 {
+font-size: 24px;
+color: #475569;
+margin-bottom: 20px;
+}
+
+.hero p {
+color: #64748b;
+font-size: 17px;
+margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+display: flex;
+gap: 15px;
+}
+
+.btn {
+display: inline-block;
+background: #0284c7;
+color: white;
+padding: 12px 25px;
+border-radius: 6px;
+text-decoration: none;
+border: none;
+cursor: pointer;
+font-size: 15px;
+transition: 0.3s;
+}
+
+.btn:hover {
+background: #0369a1;
+transform: translateY(-2px);
+}
+
+.secondary-btn {
+background: transparent;
+color: #0284c7;
+border: 2px solid #0284c7;
+}
+
+.secondary-btn:hover {
+color: white;
+}
+
+/* Profile */
+
+.profile-card {
+width: 300px;
+text-align: center;
+padding: 40px 20px;
+background: white;
+border-radius: 15px;
+
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+
+}
+
+.profile-circle {
+width: 180px;
+height: 180px;
+margin: auto auto 20px;
+
+
+border-radius: 50%;
+background: #0284c7;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+
+.profile-circle span {
+color: white;
+font-size: 55px;
+font-weight: bold;
+}
+
+.profile-card h3 {
+font-size: 24px;
+}
+
+.profile-card p {
+margin: 0;
+}
+.profile-circle
+{
+    width: 180px;
+    height: 180px;
+    margin: auto 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background:#0284C7
+}
+.profile-circle image
+{
+    width:187;
+    height: 187;
+    object-file: cover;
+    display:block;
+    align-items: center;
+
+}
+
+/* ================================
+Common Section
+================================ */
+
+.section {
+max-width: 1200px;
+margin: auto;
+padding: 80px 30px;
+}
+
+.section-title {
+text-align: center;
+font-size: 35px;
+color: #0f172a;
+margin-bottom: 50px;
+}
+
+.section-title::after {
+content: "";
+display: block;
+width: 60px;
+height: 4px;
+background: #0284c7;
+margin: 12px auto;
+}
+
+/* ================================
+About
+================================ */
+
+.about-content {
+display: grid;
+grid-template-columns: 2fr 1fr;
+gap: 50px;
+}
+
+.about-content h3 {
+font-size: 25px;
+margin-bottom: 15px;
+}
+
+.about-content p {
+color: #64748b;
+margin-bottom: 15px;
+}
+
+.about-info {
+background: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.about-info p {
+margin-bottom: 10px;
+}
+
+/* ================================
+Skills
+================================ */
+
+.skills-section {
+background: #f1f5f9;
+}
+
+.skills-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.skill-card {
+background: white;
+padding: 30px;
+border-radius: 10px;
+text-align: center;
+
+
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+
+transition: 0.3s;
+
+
+}
+
+.skill-card:hover {
+transform: translateY(-7px);
+}
+
+.skill-card h3 {
+color: #0284c7;
+margin-bottom: 10px;
+}
+
+.skill-card p {
+color: #64748b;
+}
+
+/* ================================
+Projects
+================================ */
+
+.projects-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.project-card {
+background: white;
+border-radius: 10px;
+overflow: hidden;
+
+
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+transition: 0.3s;
+
+
+}
+
+.project-card:hover {
+transform: translateY(-7px);
+}
+
+.project-image {
+height: 160px;
+background: #0f172a;
+
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+
+}
+
+.project-image span {
+color: white;
+font-size: 22px;
+font-weight: bold;
+}
+
+.project-content {
+padding: 25px;
+}
+
+.project-content h3 {
+margin-bottom: 10px;
+}
+
+.project-content p {
+color: #64748b;
+}
+
+.technologies {
+margin-top: 15px;
+font-size: 14px;
+}
+
+.project-link {
+display: inline-block;
+margin-top: 15px;
+color: #0284c7;
+text-decoration: none;
+font-weight: bold;
+}
+
+/* ================================
+Education
+================================ */
+
+.education-section {
+background: #f1f5f9;
+}
+
+.education-container {
+max-width: 800px;
+margin: auto;
+}
+
+.education-card {
+background: white;
+padding: 25px;
+margin-bottom: 20px;
+
+
+border-left: 5px solid #0284c7;
+
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+
+
+}
+
+.education-card h3 {
+margin-bottom: 5px;
+}
+
+.education-card p {
+color: #64748b;
+}
+
+.education-year {
+color: #0284c7 !important;
+font-weight: bold;
+}
+
+/* ================================
+Contact
+================================ */
+
+.contact-intro {
+text-align: center;
+color: #64748b;
+margin-bottom: 40px;
+}
+
+.contact-container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 50px;
+}
+
+.contact-info {
+background: #0f172a;
+color: white;
+padding: 40px;
+border-radius: 10px;
+}
+
+.contact-info h3 {
+margin-bottom: 25px;
+}
+
+.contact-info p {
+margin-bottom: 15px;
+}
+
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+width: 100%;
+padding: 14px;
+
+
+border: 1px solid #cbd5e1;
+border-radius: 5px;
+
+font-family: inherit;
+font-size: 15px;
+
+
+}
+
+.contact-form textarea {
+resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+outline: none;
+border-color: #0284c7;
+}
+
+/* ================================
+Footer
+================================ */
+
+footer {
+background: #0f172a;
+color: white;
+text-align: center;
+padding: 25px;
+}
+
+footer p {
+margin: 5px;
+color: #cbd5e1;
+}
+
+/* ================================
+Responsive Design
+================================ */
+
+@media (max-width: 900px) {
+
+
+.nav-links {
+    gap: 12px;
+}
+
+.hero {
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero-buttons {
+    justify-content: center;
+}
+
+.skills-container,
+.projects-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.about-content,
+.contact-container {
+    grid-template-columns: 1fr;
+}
+
+
+}
+
+@media (max-width: 600px) {
+
+
+.navbar {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero h2 {
+    font-size: 19px;
+}
+
+.skills-container,
+.projects-container {
+    grid-template-columns: 1fr;
+}
+
+.profile-card {
+    width: 100%;
+}
+
+.hero-buttons {
+    flex-direction: column;
+}
+
+.btn {
+    width: 100%;
+}
+
+         </style>
+         </head>
+            <body>
+
+<!-- Header / Navigation -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Vaishnavi Ajay Dhongade</h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- Home Section -->
+<main>
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>HELLO, I'm<br> <span>Vaishnavi Dhongade</span></h1>
+
+            <h2> STUDENT | BEGINNER | AI&DS </h2>
+
+            <p>
+               Somewhere between curiosity and code, I’m building my own path.
+        A B.Tech student in AI & Data Science, learning more than just technology.
+        Still figuring things out, still making mistakes, still growing.
+        I don’t want a perfect journey—I want one that’s truly mine.
+        Turning little ideas into bigger dreams, one step at a time.
+        Learning today, creating tomorrow.
+        Not there yet, but definitely getting there. 
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn secondary-btn">View My Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="profile-card">
+            <div class="profile-circle">
+            <span> VD </span>
+            </div>
+            <h3>Vaishnavi Dhongade</h3>
+            <p>AI&DS STUDENT</p>
+         </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+
+            <div>
+                <h3>Who Am I?</h3>
+
+                <p>
+                    I am a B.Tech student specializing in Artificial Intelligence and Data Science, driven by curiosity and a desire to understand how technology can shape the world around us. I am exploring programming, data, and AI while building a strong foundation through continuous learning and hands-on projects.
+                </p>
+            <P>
+                I enjoy turning ideas into practical solutions and challenging myself to learn something new with every project. As I grow in this field, my goal is to combine technical knowledge with creativity, problem-solving, and a willingness to keep learning.
+            <p>
+             
+                </p>
+            </div>
+
+            <div class="about-info">
+                <p><strong>Name:</strong> Vaishnavi Dhongade</p>
+                <p><strong>Qualification:</strong> Btech in AI&DS</p>
+                <p><strong>Experience:</strong> Fresher</p>
+                <p><strong>Location:</strong> Satara, Maharashtra</p>
+                <p><strong>Email:</strong> vaishnavidhongade1208@gmail.com</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Semantic HTML and webpage structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Responsive design and modern layouts</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Core Java and object-oriented programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>SQL</h3>
+                <p>Database queries and data management</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Git</h3>
+                <p>Version control and project management</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Spring</h3>
+                <p>Basic knowledge of Spring Framework</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>Project 01</span>
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Student Management System</h3>
+
+                    <p>
+                        A web-based application for managing student
+                        information, including adding, updating,
+                        deleting and viewing student records.
+                    </p>
+
+                    <p class="technologies">
+                        <strong>Technologies:</strong>
+                        HTML, CSS, Java, SQL
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Project 2 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>Project 02</span>
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Login Management System</h3>
+
+                    <p>
+                        A system that records user login activity
+                        and displays login history using a simple
+                        web interface.
+                    </p>
+
+                    <p class="technologies">
+                        <strong>Technologies:</strong>
+                        HTML, CSS, Java, SQL
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Project 3 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>Project 03</span>
+                </div>
+
+                <div class="project-content">
+
+                    <h3>Portfolio Website</h3>
+
+                    <p>
+                        A responsive personal portfolio website
+                        created to showcase my skills, education,
+                        projects and contact information.
+                    </p>
+
+                    <p class="technologies">
+                        <strong>Technologies:</strong>
+                        HTML, CSS
+                    </p>
+
+                    <a href="#" class="project-link">
+                        View Project →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+
+                <h3>Master of Computer Applications</h3>
+
+                <p class="education-year">2025 - Present</p>
+
+                <p>
+                    Your University / College Name
+                </p>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <h3>Btech in AI&DS</h3>
+
+                <p class="education-year">2025 - Present</p>
+
+                <p>
+                    Yashoda Technical Campus, Satara.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p class="contact-intro">
+            I'm currently looking for opportunities where I can
+            learn, grow and contribute. Feel free to contact me.
+        </p>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Let's Connect</h3>
+
+                <p>
+                    📧vaishnavidhongade1208@gmail.com
+                </p>
+
+                <p>
+                    📱 +91 7249151208
+                </p>
+
+                <p>
+                    📍 Satara, Maharashtra
+                </p>
+
+            </div>
+
+
+            <form class="contact-form">
+
+                <input type="text"
+                       placeholder="Your name"
+                       required>
+
+                <input type="email"
+                       placeholder="vaishnavidhongade1208@gmail.com"
+                       required>
+
+                <textarea
+                    placeholder="Hi I'm a Java Developer"
+                    rows="5"
+                    required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- Footer -->
+<footer>
+
+    <p>
+        © 2026 Your Name. All Rights Reserved.
+    </p>
+
+    <p>
+        Built with HTML & CSS
+    </p>
+
+</footer>
+
+</body>
+         
+         </html>
